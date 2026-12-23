@@ -11,7 +11,7 @@ const drafts: Draft[] = [
   { text: "Your sock left with the spin cycle and never wrote back.", denial: 2, motive: 1, twist: 2 },
   { text: "I washed a pair; the dryer is the one with the appetite.", denial: 3, motive: 1, twist: 1 },
   { text: "That sock saw your gym shoes and chose the drain over another shift.", denial: 2, motive: 3, twist: 3 },
-  { text: "One sock entered witness protection after what your feet did to its twin.", denial: 3, motive: 3, twist: 4 },
+  { text: "I did not eat your sock; it entered witness protection after what your feet did to its twin.", denial: 4, motive: 3, twist: 4 },
 ];
 
 function score(d: Draft): number {
