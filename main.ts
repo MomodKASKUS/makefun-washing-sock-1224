@@ -24,6 +24,8 @@ function check(line: string): string {
   if (text.includes("\n")) throw new Error("excuse must be exactly one line");
   if (text.length > 140) throw new Error(`too long for one breath: ${text.length}/140`);
   if (!/sock/i.test(text)) throw new Error("the sock must be mentioned");
+  if (!/did not eat/i.test(text)) throw new Error("the machine must deny the meal");
+  if (!/witness protection/i.test(text)) throw new Error("keep the relocation twist");
   if (/--/.test(text)) throw new Error("no double dashes in the testimony");
   return text;
 }
